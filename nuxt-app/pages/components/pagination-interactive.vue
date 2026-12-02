@@ -7,7 +7,7 @@
         data-test-id="interactive-pagination"
         :currentPage="currentPage"
         :totalPages="totalPages"
-        :aria="{ label: 'Mock items pages' }"
+        :aria="paginationAria"
         @pie-pagination-page-change="handlePageChange">
       </pie-pagination>
 
@@ -28,6 +28,13 @@ import '@justeattakeaway/pie-webc/components/pagination.js';
 const PAGE_SIZE = 10;
 const TOTAL_ITEMS = 100;
 const TOTAL_PAGES = Math.ceil(TOTAL_ITEMS / PAGE_SIZE);
+
+const paginationAria = {
+  label: 'Mock items pages',
+  previousPage: 'Previous page',
+  nextPage: 'Next page',
+  page: 'Page {page}',
+};
 
 // Fake in-memory dataset so the demo does not depend on a backend.
 const mockItems = Array.from({ length: TOTAL_ITEMS }, (_, index) => ({

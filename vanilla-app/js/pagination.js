@@ -15,9 +15,25 @@ const examples = [
     { label: 'Ellipsis near start (page 2 of 50)', currentPage: 2, totalPages: 50 },
     { label: 'Ellipsis in the middle (page 25 of 50)', currentPage: 25, totalPages: 50 },
     { label: 'Ellipsis near end (page 49 of 50)', currentPage: 49, totalPages: 50 },
-    { label: 'Custom aria label', currentPage: 3, totalPages: 20, aria: { label: 'Search results pages' } },
+    {
+        label: 'Custom aria label',
+        currentPage: 3,
+        totalPages: 20,
+        aria: {
+            label: 'Search results pages',
+            previousPage: 'Go to previous page',
+            nextPage: 'Go to next page',
+            page: 'Go to page {page}',
+        },
+    },
     { label: 'Disabled', currentPage: 3, totalPages: 5, disabled: true },
 ];
+
+const defaultAria = {
+    previousPage: 'Previous page',
+    nextPage: 'Next page',
+    page: 'Page {page}',
+};
 
 document.querySelector('#app').innerHTML = examples
     .map(({ label, currentPage, totalPages, disabled }) => `
@@ -35,7 +51,5 @@ document.querySelector('#app').innerHTML = examples
 document.querySelectorAll('.c-pagination-example').forEach((section, index) => {
     const { aria } = examples[index];
 
-    if (aria) {
-        section.querySelector('pie-pagination').aria = aria;
-    }
+    section.querySelector('pie-pagination').aria = aria ?? defaultAria;
 });

@@ -34,7 +34,12 @@ export default function PaginationInteractive() {
                     data-test-id="interactive-pagination"
                     currentPage={currentPage}
                     totalPages={TOTAL_PAGES}
-                    aria={{ label: 'Mock items pages' }}
+                    aria={{
+                        label: 'Mock items pages',
+                        previousPage: 'Previous page',
+                        nextPage: 'Next page',
+                        page: 'Page {page}',
+                    }}
                     onPiePaginationPageChange={handlePageChange}
                 />
 
