@@ -10,6 +10,8 @@
 		<pie-avatar src="https://webc.pie.design/static/images/pie-avatar--static-image.jpg" label="Ada Lovelace" tag="button"></pie-avatar>
 	<h1> Avatar initials as button </h1>
 		<pie-avatar label="Ada Lovelace" tag="button"></pie-avatar>
+	<h1> Avatar isIcon + size=large </h1>
+		<pie-avatar isIcon size="large" label="Ada Lovelace" tag="div"></pie-avatar>
 	</div>
 </template>
 

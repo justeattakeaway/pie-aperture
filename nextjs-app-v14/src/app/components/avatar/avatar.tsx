@@ -16,6 +16,8 @@ export default function Avatar() {
             <PieAvatar src="https://webc.pie.design/static/images/pie-avatar--static-image.jpg" label="Ada Lovelace" tag="button"></PieAvatar>
             <h1>Avatar initials as button</h1>
             <PieAvatar label="Ada Lovelace" tag="button"></PieAvatar>
+            <h1>Avatar isIcon + size=large</h1>
+            <PieAvatar isIcon size="large" label="Ada Lovelace" tag="div"></PieAvatar>
         </NavigationLayout>
     );
 }
