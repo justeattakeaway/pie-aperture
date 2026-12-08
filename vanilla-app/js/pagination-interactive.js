@@ -36,7 +36,12 @@ const status = document.querySelector('[data-test-id="pagination-status"]');
 const list = document.querySelector('[data-test-id="pagination-items"]');
 
 // `aria` is an object property, so it is set imperatively rather than as an attribute.
-pagination.aria = { label: 'Mock items pages' };
+pagination.aria = {
+    label: 'Mock items pages',
+    previousPage: 'Previous page',
+    nextPage: 'Next page',
+    page: 'Page {page}',
+};
 
 const renderPage = () => {
     const startIndex = (currentPage - 1) * PAGE_SIZE;

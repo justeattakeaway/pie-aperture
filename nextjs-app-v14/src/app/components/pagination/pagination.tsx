@@ -12,6 +12,15 @@ type PaginationExample = {
     aria?: { label: string };
 };
 
+// The previous/next controls have no visible text, so their accessible names come from `aria`.
+// An example can override the landmark `label`.
+const defaultAria = {
+    label: 'Pagination',
+    previousPage: 'Previous page',
+    nextPage: 'Next page',
+    page: 'Page {page}',
+};
+
 const examples: PaginationExample[] = [
     { label: 'Default (page 1 of 5)', currentPage: 1, totalPages: 5 },
     { label: 'Middle page (page 3 of 5)', currentPage: 3, totalPages: 5 },
@@ -31,17 +40,23 @@ const examples: PaginationExample[] = [
 export default function Pagination() {
     return (
         <NavigationLayout title="Pagination">
-            {examples.map(({ label, currentPage, totalPages, disabled, aria }) => (
-                <section className="c-pagination-example" key={label}>
-                    <h2>{label}</h2>
-                    <PiePagination
-                        currentPage={currentPage}
-                        totalPages={totalPages}
-                        disabled={disabled}
-                        aria={aria}
-                    />
-                </section>
-            ))}
+            {examples.map(({ label, currentPage, totalPages, disabled, aria }) => {
+                // Held in a variable (not an inline object literal) so it also compiles against
+                // pie-webc versions that predate the required aria props.
+                const exampleAria = { ...defaultAria, ...aria };
+
+                return (
+                    <section className="c-pagination-example" key={label}>
+                        <h2>{label}</h2>
+                        <PiePagination
+                            currentPage={currentPage}
+                            totalPages={totalPages}
+                            disabled={disabled}
+                            aria={exampleAria}
+                        />
+                    </section>
+                );
+            })}
         </NavigationLayout>
     );
 }

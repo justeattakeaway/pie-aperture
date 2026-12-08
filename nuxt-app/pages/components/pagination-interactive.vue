@@ -7,7 +7,7 @@
         data-test-id="interactive-pagination"
         :currentPage="currentPage"
         :totalPages="totalPages"
-        :aria="{ label: 'Mock items pages' }"
+        :aria="{ label: 'Mock items pages', previousPage: 'Previous page', nextPage: 'Next page', page: 'Page {page}' }"
         @pie-pagination-page-change="handlePageChange">
       </pie-pagination>
 

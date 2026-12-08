@@ -19,6 +19,15 @@ const examples = [
     { label: 'Disabled', currentPage: 3, totalPages: 5, disabled: true },
 ];
 
+// The pagination aria props are required, as the previous/next icon buttons have no visible text.
+// An example can override the landmark `label`.
+const defaultAria = {
+    label: 'Pagination',
+    previousPage: 'Previous page',
+    nextPage: 'Next page',
+    page: 'Page {page}',
+};
+
 document.querySelector('#app').innerHTML = examples
     .map(({ label, currentPage, totalPages, disabled }) => `
         <section class="c-pagination-example">
@@ -35,7 +44,5 @@ document.querySelector('#app').innerHTML = examples
 document.querySelectorAll('.c-pagination-example').forEach((section, index) => {
     const { aria } = examples[index];
 
-    if (aria) {
-        section.querySelector('pie-pagination').aria = aria;
-    }
+    section.querySelector('pie-pagination').aria = { ...defaultAria, ...aria };
 });
