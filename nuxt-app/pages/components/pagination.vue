@@ -9,7 +9,7 @@
         :currentPage="example.currentPage"
         :totalPages="example.totalPages"
         :disabled="example.disabled"
-        :aria="example.aria">
+        :aria="{ ...defaultAria, ...example.aria }">
       </pie-pagination>
     </section>
   </div>
@@ -25,6 +25,15 @@ type PaginationExample = {
   totalPages: number;
   disabled?: boolean;
   aria?: { label: string };
+};
+
+// The pagination aria props are required, as the previous/next icon buttons have no visible text.
+// An example can override the landmark `label`.
+const defaultAria = {
+  label: 'Pagination',
+  previousPage: 'Previous page',
+  nextPage: 'Next page',
+  page: 'Page {page}',
 };
 
 const examples: PaginationExample[] = [

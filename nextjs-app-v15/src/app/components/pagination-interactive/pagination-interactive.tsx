@@ -15,6 +15,16 @@ const MOCK_ITEMS = Array.from({ length: TOTAL_ITEMS }, (_, index) => ({
     name: `Item ${index + 1}`,
 }));
 
+// The previous/next controls have no visible text, so their accessible names come from `aria`.
+// Held in a variable (not an inline object literal) so it also compiles against pie-webc versions
+// that predate the required aria props.
+const paginationAria = {
+    label: 'Mock items pages',
+    previousPage: 'Previous page',
+    nextPage: 'Next page',
+    page: 'Page {page}',
+};
+
 export default function PaginationInteractive() {
     const [currentPage, setCurrentPage] = useState(1);
 
@@ -34,7 +44,7 @@ export default function PaginationInteractive() {
                     data-test-id="interactive-pagination"
                     currentPage={currentPage}
                     totalPages={TOTAL_PAGES}
-                    aria={{ label: 'Mock items pages' }}
+                    aria={paginationAria}
                     onPiePaginationPageChange={handlePageChange}
                 />
 
