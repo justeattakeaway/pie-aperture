@@ -1942,6 +1942,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@justeattakeaway/pie-popover@npm:0.1.0":
+  version: 0.1.0
+  resolution: "@justeattakeaway/pie-popover@npm:0.1.0"
+  dependencies:
+    "@justeattakeaway/pie-webc-core": 22.1.1
+  checksum: 2127907b16b84bd9f7e7b29b717788506eec7d6c6f802f3c58b5308cdf6870622af30215315082d0857a666d42ebd2298981f2d8afd14013b893a2e28b3951dd
+  languageName: node
+  linkType: hard
+
 "@justeattakeaway/pie-radio-group@npm:1.2.18":
   version: 1.2.18
   resolution: "@justeattakeaway/pie-radio-group@npm:1.2.18"
@@ -1973,12 +1982,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-skeleton@npm:0.0.0-snapshot-release-20261209094937":
-  version: 0.0.0-snapshot-release-20261209094937
-  resolution: "@justeattakeaway/pie-skeleton@npm:0.0.0-snapshot-release-20261209094937"
+"@justeattakeaway/pie-skeleton@npm:0.5.0":
+  version: 0.5.0
+  resolution: "@justeattakeaway/pie-skeleton@npm:0.5.0"
   dependencies:
     "@justeattakeaway/pie-webc-core": 22.1.1
-  checksum: 05bc3b77e1ee892591dae188c9b1831ef92df347c85fc3f44c5d4b9a25604e2995051286545f2bbaa097081494939c00509d036c9e55cb7710c8da4e174c6406
+  checksum: 609b0d1b0d639d60bc558627c51789a53911e08ed5dc96e33a3a135899711ce87503c7c2d98758ed79386722de1561289409539e58cffac1131caa38674dc91d
   languageName: node
   linkType: hard
 
@@ -2110,9 +2119,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-webc@npm:0.0.0-snapshot-release-20261209094937":
-  version: 0.0.0-snapshot-release-20261209094937
-  resolution: "@justeattakeaway/pie-webc@npm:0.0.0-snapshot-release-20261209094937"
+"@justeattakeaway/pie-webc@npm:1.2.0":
+  version: 1.2.0
+  resolution: "@justeattakeaway/pie-webc@npm:1.2.0"
   dependencies:
     "@justeattakeaway/pie-accordion": 1.0.6
     "@justeattakeaway/pie-assistive-text": 1.0.21
@@ -2136,10 +2145,11 @@ __metadata:
     "@justeattakeaway/pie-modal": 1.27.21
     "@justeattakeaway/pie-notification": 1.0.7
     "@justeattakeaway/pie-pagination": 0.3.1
+    "@justeattakeaway/pie-popover": 0.1.0
     "@justeattakeaway/pie-radio": 1.2.11
     "@justeattakeaway/pie-radio-group": 1.2.18
     "@justeattakeaway/pie-select": 0.10.4
-    "@justeattakeaway/pie-skeleton": 0.0.0-snapshot-release-20261209094937
+    "@justeattakeaway/pie-skeleton": 0.5.0
     "@justeattakeaway/pie-spinner": 1.5.13
     "@justeattakeaway/pie-switch": 2.7.13
     "@justeattakeaway/pie-tabs": 0.1.40
@@ -2150,7 +2160,7 @@ __metadata:
     "@justeattakeaway/pie-toast": 1.2.12
     "@justeattakeaway/pie-toast-provider": 1.3.9
     "@justeattakeaway/pie-tooltip": 0.8.4
-  checksum: 892c3e6d2234695f1055158082a46a64244c61cf7a383cdbfa8bef40788f4096393609f2f5423d760c835b8240994e34e218e972ffb93b0b37ef64f57d30423d
+  checksum: 8983d24db0288065cd3b04211d2a4b446445cd47dcaf822db3668fc49342958f1125bdf731cc209e7e3b1900fd215668b1b2daa061426b8271f18022d03ee240
   languageName: node
   linkType: hard
 
@@ -10487,7 +10497,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261209094937
+    "@justeattakeaway/pie-webc": 1.2.0
     "@lit-labs/nextjs": 0.2.3
     "@lit/react": 1.0.7
     "@types/node": 20.19.25
@@ -10511,7 +10521,7 @@ __metadata:
     "@eslint/eslintrc": 3
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261209094937
+    "@justeattakeaway/pie-webc": 1.2.0
     "@lit-labs/nextjs": 0.2.4
     "@lit/react": 1.0.8
     "@types/node": 20.19.25
@@ -10820,7 +10830,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261209094937
+    "@justeattakeaway/pie-webc": 1.2.0
     just-kebab-case: 4.2.0
     npm-check-updates: 18.3.1
     nuxt: 3.14.1592
@@ -11454,7 +11464,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "pie-aperture@workspace:."
   dependencies:
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261209094937
+    "@justeattakeaway/pie-webc": 1.2.0
     "@percy/cli": 1.32.6
     "@percy/playwright": 1.1.2
     "@playwright/test": 1.50.1
@@ -14413,7 +14423,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261209094937
+    "@justeattakeaway/pie-webc": 1.2.0
     npm-check-updates: 18.3.1
     sass: 1.98.0
     vite: 4.5.5
