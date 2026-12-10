@@ -19,9 +19,9 @@
     "vite-plugin-html-inject": "1.1.2"
   },
   "dependencies": {
-    "@justeattakeaway/pie-css": "1.9.3",
-    "@justeattakeaway/pie-icons-webc": "1.31.1",
-    "@justeattakeaway/pie-webc": "1.2.0"
+    "@justeattakeaway/pie-css": "0.0.0-snapshot-release-20261210143304",
+    "@justeattakeaway/pie-icons-webc": "0.0.0-snapshot-release-20261210143304",
+    "@justeattakeaway/pie-webc": "0.0.0-snapshot-release-20261210143304"
   },
   "installConfig": {
     "hoistingLimits": "workspaces"
