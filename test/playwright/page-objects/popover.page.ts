@@ -14,6 +14,14 @@ export class PopoverPage {
     readonly option: Locator;
     readonly optionInner: Locator;
     readonly iconOption: Locator;
+    readonly filterSummary: Locator;
+    readonly under30Filter: Locator;
+    readonly cuisineTrigger: Locator;
+    readonly cuisinePopover: Locator;
+    readonly cuisineOptions: Locator;
+    readonly rtlTrigger: Locator;
+    readonly rtlPopover: Locator;
+    readonly customPopover: Locator;
 
     constructor(page: Page) {
         this.page = page;
@@ -26,8 +34,16 @@ export class PopoverPage {
         this.manualTrigger = page.getByTestId('popover-manual-trigger');
         this.manualPopover = page.getByTestId('popover-manual');
         this.option = page.getByTestId('popover-option-vegetarian');
-        this.optionInner = page.locator('[data-test-id="popover-option-vegetarian"] button');
-        this.iconOption = page.getByTestId('popover-icon').getByRole('button', { name: 'Vegetarian', exact: true });
+        this.optionInner = page.locator('[data-test-id="popover-option-vegetarian"] input');
+        this.iconOption = page.getByTestId('popover-icon').getByRole('button', { name: 'Save restaurant', exact: true });
+        this.filterSummary = page.getByTestId('popover-filter-summary');
+        this.under30Filter = page.getByTestId('popover-option-under-30');
+        this.cuisineTrigger = page.getByTestId('popover-cuisine-trigger');
+        this.cuisinePopover = page.getByTestId('popover-cuisine');
+        this.cuisineOptions = page.getByTestId('popover-cuisine-options');
+        this.rtlTrigger = page.getByTestId('popover-rtl-trigger');
+        this.rtlPopover = page.getByTestId('popover-rtl');
+        this.customPopover = page.getByTestId('popover-custom');
     }
 
     async goto() {

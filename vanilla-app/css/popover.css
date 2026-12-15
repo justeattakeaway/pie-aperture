@@ -3,6 +3,18 @@
     display: inline-block;
 }
 
+.c-popover-anchor--wide {
+    inline-size: min(100%, 320px, calc(100vw - 32px));
+}
+
+.c-popover-anchor--top {
+    padding-block-start: 180px;
+}
+
+.c-popover-anchor--roomy {
+    padding-block-start: 240px;
+}
+
 .c-popover-content {
     display: flex;
     flex-direction: column;
