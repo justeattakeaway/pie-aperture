@@ -10,13 +10,20 @@ registerVisualTests(appName, getVisualPages(appName));
 const popoverUrl = appName === 'vanilla-app' ? '/components/popover.html' : '/components/popover';
 const placements = ['bottom-start', 'bottom-end', 'top-start', 'top-end'] as const;
 
-test.describe(`Popover placement visuals - ${appName}`, () => {
+const placementDescriptions: Record<typeof placements[number], string> = {
+  'bottom-start': 'below the trigger aligned to its start edge',
+  'bottom-end': 'below the trigger aligned to its end edge',
+  'top-start': 'above the trigger aligned to its start edge',
+  'top-end': 'above the trigger aligned to its end edge',
+};
+
+test.describe(`Cuisine popover placement - ${appName}`, () => {
   for (const direction of ['ltr', 'rtl'] as const) {
     for (const position of placements) {
-      test(`captures ${position} in ${direction}`, async ({ page }) => {
-        await gotoAndSettle(page, `${popoverUrl}?PERCY=true&placement=${position}&direction=${direction}`);
-        const popover = page.getByTestId('popover-cuisine');
+      test(`places the cuisine popover ${placementDescriptions[position]} in ${direction}`, async ({ page }) => {
+        await gotoAndSettle(page, `${popoverUrl}?PERCY=true`);
 
+        const popover = page.getByTestId('popover-cuisine');
         await popover.evaluate(async (element, props) => {
           const panel = element as HTMLElement & { position: string; updateComplete: Promise<unknown> };
           panel.position = props.position;
@@ -39,7 +46,7 @@ test.describe(`Popover placement visuals - ${appName}`, () => {
           return Math.abs(horizontalGap) < 1 && Math.abs(verticalGap) < 1;
         }).toBe(true);
 
-        await percySnapshot(page, `Popover - ${position} - ${direction}`);
+        await percySnapshot(page, `Cuisine popover ${position} - ${placementDescriptions[position]} - ${direction}`);
       });
     }
   }
