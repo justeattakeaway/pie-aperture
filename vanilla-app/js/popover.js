@@ -93,7 +93,7 @@ document.querySelector('#app').innerHTML = `
             trigger="popover-custom-trigger"
             position="top-end"
             isOpen
-            style="--popover-background-color: var(--dt-color-container-strong); --popover-padding: var(--dt-spacing-c); --popover-border-radius: var(--dt-radius-rounded-b); --popover-box-shadow: var(--dt-elevation-above-20); --popover-offset: var(--dt-spacing-c); --popover-inline-size: 320px; --popover-min-inline-size: 180px; --popover-max-inline-size: 240px;"
+            style="--popover-background-color: var(--dt-color-container-strong); --popover-padding-block: var(--dt-spacing-c); --popover-padding-inline: var(--dt-spacing-c); --popover-border-radius: var(--dt-radius-rounded-b); --popover-box-shadow: var(--dt-elevation-above-20); --popover-offset: var(--dt-spacing-c); --popover-inline-size: 320px; --popover-min-inline-size: 180px; --popover-max-inline-size: 240px;"
         >
             <div class="c-popover-content">
                 <p class="c-popover-content__text">Your restaurant is saved to Favourites.</p>

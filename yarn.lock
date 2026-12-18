@@ -1692,13 +1692,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-avatar@npm:0.11.0":
-  version: 0.11.0
-  resolution: "@justeattakeaway/pie-avatar@npm:0.11.0"
+"@justeattakeaway/pie-avatar@npm:0.12.0":
+  version: 0.12.0
+  resolution: "@justeattakeaway/pie-avatar@npm:0.12.0"
   dependencies:
     "@justeattakeaway/pie-icons-webc": 1.32.3
     "@justeattakeaway/pie-webc-core": 22.2.0
-  checksum: 2d446cd290d3fba28381c07eded2b07d2cdf5e8129859390fe423bc2e12b9ef4ba7a403faee17506851f764fab6786712a5a5c7599e006d6ddfa90d87bf35488
+  checksum: 46ef13a939723a0964b7bbf6eaf5dc6fad4a88229ba89e5cff144f82e3e1eecca674bb5c7760afe18d624b40d6d0e43e4311e7b822b0ccc2f26352574ae8f7a4
   languageName: node
   linkType: hard
 
@@ -1809,9 +1809,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-dropdown@npm:0.1.6":
-  version: 0.1.6
-  resolution: "@justeattakeaway/pie-dropdown@npm:0.1.6"
+"@justeattakeaway/pie-dropdown@npm:0.2.1":
+  version: 0.2.1
+  resolution: "@justeattakeaway/pie-dropdown@npm:0.2.1"
   dependencies:
     "@justeattakeaway/pie-assistive-text": 1.0.23
     "@justeattakeaway/pie-checkbox": 1.4.17
@@ -1819,11 +1819,11 @@ __metadata:
     "@justeattakeaway/pie-chip": 1.0.24
     "@justeattakeaway/pie-form-label": 1.0.5
     "@justeattakeaway/pie-icons-webc": 1.32.3
-    "@justeattakeaway/pie-list": 1.1.3
+    "@justeattakeaway/pie-list": 1.1.4
     "@justeattakeaway/pie-spinner": 1.5.15
     "@justeattakeaway/pie-webc-core": 22.2.0
     element-internals-polyfill: 1.3.13
-  checksum: 5e8ecd588b834617ee4a9784625a5edb4f9d531ebe45b45847fd209927b6326baa0e83887501c880a042ed89ef691535c5d69715991a5834e49180921c611d2c
+  checksum: 97ddde696d9d7213d706d7789591fc0bd876fc204f0fc79d0436f82d47cb591e20da8f4246fbe3145a2c0f61c827b0ab57d7e1add45a5de84637024f01ff72e6
   languageName: node
   linkType: hard
 
@@ -1884,13 +1884,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-list@npm:1.1.3":
-  version: 1.1.3
-  resolution: "@justeattakeaway/pie-list@npm:1.1.3"
+"@justeattakeaway/pie-list@npm:1.1.4":
+  version: 1.1.4
+  resolution: "@justeattakeaway/pie-list@npm:1.1.4"
   dependencies:
     "@justeattakeaway/pie-webc-core": 22.2.0
     "@lit/context": 1.1.6
-  checksum: 2833900cf8e5b091bb59a4c2ae54f87a8e833a958f1bebf8febe62fed882709eee00ed0bb8cde00f47e340ebc2d56c8456b0ef74376a5a24caa70b20db285eda
+  checksum: 094c578d83805c2fbc378dd393a715f27c1ddd5f7f6053c723006fb6a676200ef38a134a841ce8a66d99dd10ea4f69564af2491419d6abd45a38829da6ee3ac9
   languageName: node
   linkType: hard
 
@@ -1942,12 +1942,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-popover@npm:0.0.0-snapshot-release-20261215175349":
-  version: 0.0.0-snapshot-release-20261215175349
-  resolution: "@justeattakeaway/pie-popover@npm:0.0.0-snapshot-release-20261215175349"
+"@justeattakeaway/pie-popover@npm:0.3.0":
+  version: 0.3.0
+  resolution: "@justeattakeaway/pie-popover@npm:0.3.0"
   dependencies:
     "@justeattakeaway/pie-webc-core": 22.2.0
-  checksum: 1376dabb4113b66647433f67702e2af0d59f78c3fed204ed0affc3dd2a5de33126e6a4c328f3694232bbaa82ff8723cef4de5291b71d55b629f488fbf2ce1678
+  checksum: 12ee25392efce40ebaa7e064410bd7c04beb63afedaa35dd63c7768d7cf2a24e410797e79e250839853d5ff927b652d108311078d35ff47a15cea6a23edd53dd
   languageName: node
   linkType: hard
 
@@ -2119,13 +2119,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-webc@npm:0.0.0-snapshot-release-20261215175349":
-  version: 0.0.0-snapshot-release-20261215175349
-  resolution: "@justeattakeaway/pie-webc@npm:0.0.0-snapshot-release-20261215175349"
+"@justeattakeaway/pie-webc@npm:1.4.0":
+  version: 1.4.0
+  resolution: "@justeattakeaway/pie-webc@npm:1.4.0"
   dependencies:
     "@justeattakeaway/pie-accordion": 1.0.8
     "@justeattakeaway/pie-assistive-text": 1.0.23
-    "@justeattakeaway/pie-avatar": 0.11.0
+    "@justeattakeaway/pie-avatar": 0.12.0
     "@justeattakeaway/pie-breadcrumb": 1.0.25
     "@justeattakeaway/pie-button": 1.17.0
     "@justeattakeaway/pie-card": 2.0.4
@@ -2135,17 +2135,17 @@ __metadata:
     "@justeattakeaway/pie-cookie-banner": 1.12.8
     "@justeattakeaway/pie-data-table": 0.4.5
     "@justeattakeaway/pie-divider": 1.5.42
-    "@justeattakeaway/pie-dropdown": 0.1.6
+    "@justeattakeaway/pie-dropdown": 0.2.1
     "@justeattakeaway/pie-form-label": 1.0.5
     "@justeattakeaway/pie-icon-button": 2.9.0
     "@justeattakeaway/pie-icon-with-background": 0.4.10
     "@justeattakeaway/pie-link": 1.5.16
-    "@justeattakeaway/pie-list": 1.1.3
+    "@justeattakeaway/pie-list": 1.1.4
     "@justeattakeaway/pie-lottie-player": 1.0.5
     "@justeattakeaway/pie-modal": 1.27.23
     "@justeattakeaway/pie-notification": 1.0.9
     "@justeattakeaway/pie-pagination": 0.3.3
-    "@justeattakeaway/pie-popover": 0.0.0-snapshot-release-20261215175349
+    "@justeattakeaway/pie-popover": 0.3.0
     "@justeattakeaway/pie-radio": 1.2.13
     "@justeattakeaway/pie-radio-group": 1.2.20
     "@justeattakeaway/pie-select": 0.10.6
@@ -2160,7 +2160,7 @@ __metadata:
     "@justeattakeaway/pie-toast": 1.2.14
     "@justeattakeaway/pie-toast-provider": 1.3.11
     "@justeattakeaway/pie-tooltip": 0.8.6
-  checksum: e365fa64d72b7c6d7c571d1ffe9332f439400ddca33fd801162eafe732351c1a041cebcec688728c2439810e0ad9afce132e349678411d047c6aed7094e42b52
+  checksum: 3b6b56fb0f06b18a7cb3b777496a937c77fef1af4973bcefa46164be1202dd084488a39cc96c6b9542f26261bece2c6ae5103334c0182678d150b1329f7803fc
   languageName: node
   linkType: hard
 
@@ -10497,7 +10497,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261215175349
+    "@justeattakeaway/pie-webc": 1.4.0
     "@lit-labs/nextjs": 0.2.3
     "@lit/react": 1.0.7
     "@types/node": 20.19.25
@@ -10521,7 +10521,7 @@ __metadata:
     "@eslint/eslintrc": 3
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261215175349
+    "@justeattakeaway/pie-webc": 1.4.0
     "@lit-labs/nextjs": 0.2.4
     "@lit/react": 1.0.8
     "@types/node": 20.19.25
@@ -10830,7 +10830,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261215175349
+    "@justeattakeaway/pie-webc": 1.4.0
     just-kebab-case: 4.2.0
     npm-check-updates: 18.3.1
     nuxt: 3.14.1592
@@ -11464,7 +11464,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "pie-aperture@workspace:."
   dependencies:
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261215175349
+    "@justeattakeaway/pie-webc": 1.4.0
     "@percy/cli": 1.32.6
     "@percy/playwright": 1.1.2
     "@playwright/test": 1.50.1
@@ -14423,7 +14423,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261215175349
+    "@justeattakeaway/pie-webc": 1.4.0
     npm-check-updates: 18.3.1
     sass: 1.98.0
     vite: 4.5.5

@@ -187,7 +187,8 @@ const cuisines = ['Italian', 'Japanese', 'Mexican', 'Indian', 'Thai', 'Greek', '
 // The supported surface customisation API.
 const customSurfaceStyle = {
     '--popover-background-color': 'var(--dt-color-container-strong)',
-    '--popover-padding': 'var(--dt-spacing-c)',
+    '--popover-padding-block': 'var(--dt-spacing-c)',
+    '--popover-padding-inline': 'var(--dt-spacing-c)',
     '--popover-border-radius': 'var(--dt-radius-rounded-b)',
     '--popover-box-shadow': 'var(--dt-elevation-above-20)',
     '--popover-offset': 'var(--dt-spacing-c)',
