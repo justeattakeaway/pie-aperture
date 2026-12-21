@@ -1692,13 +1692,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-avatar@npm:0.0.0-snapshot-release-20261221121019":
-  version: 0.0.0-snapshot-release-20261221121019
-  resolution: "@justeattakeaway/pie-avatar@npm:0.0.0-snapshot-release-20261221121019"
+"@justeattakeaway/pie-avatar@npm:0.13.0":
+  version: 0.13.0
+  resolution: "@justeattakeaway/pie-avatar@npm:0.13.0"
   dependencies:
     "@justeattakeaway/pie-icons-webc": 1.32.3
     "@justeattakeaway/pie-webc-core": 22.2.0
-  checksum: e35d6b4620a42f4065b28abe3fabb99b4089c52af0b7e6e60cd0ca4cb3a308a525b12d04d430fa95d4eeb44abffb485e9cc561010ee2625632456481f30cd812
+  checksum: 77aba4cf999566ff8bdecb9b2d42f27ad3742546e74e053fe63fdcbdcdb181551a02f8473952728bab099ce2ab196ee28a406bc9810cf45be3c4b82143746284
   languageName: node
   linkType: hard
 
@@ -2119,13 +2119,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@justeattakeaway/pie-webc@npm:0.0.0-snapshot-release-20261221121019":
-  version: 0.0.0-snapshot-release-20261221121019
-  resolution: "@justeattakeaway/pie-webc@npm:0.0.0-snapshot-release-20261221121019"
+"@justeattakeaway/pie-webc@npm:1.4.2":
+  version: 1.4.2
+  resolution: "@justeattakeaway/pie-webc@npm:1.4.2"
   dependencies:
     "@justeattakeaway/pie-accordion": 1.0.8
     "@justeattakeaway/pie-assistive-text": 1.0.23
-    "@justeattakeaway/pie-avatar": 0.0.0-snapshot-release-20261221121019
+    "@justeattakeaway/pie-avatar": 0.13.0
     "@justeattakeaway/pie-breadcrumb": 1.0.25
     "@justeattakeaway/pie-button": 1.17.0
     "@justeattakeaway/pie-card": 2.0.4
@@ -2160,7 +2160,7 @@ __metadata:
     "@justeattakeaway/pie-toast": 1.2.14
     "@justeattakeaway/pie-toast-provider": 1.3.11
     "@justeattakeaway/pie-tooltip": 0.8.6
-  checksum: e34bd68a616957b7ec8a43bc1f06e4aeeb5e1a79265bdbcf532282d98e54c4b9ad169492c8eaed3979d6dad6eb1c6b5e5e2306f7e971621791c20ebd8aa46bd3
+  checksum: 02438d69aff43123a0299b89c76d67ae1c3d360f11bf3115f499a1160e7d191b1aca0b3830bcc2313d609ec6611167ed9dacd12521810628b750562eac791df2
   languageName: node
   linkType: hard
 
@@ -10497,7 +10497,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261221121019
+    "@justeattakeaway/pie-webc": 1.4.2
     "@lit-labs/nextjs": 0.2.3
     "@lit/react": 1.0.7
     "@types/node": 20.19.25
@@ -10521,7 +10521,7 @@ __metadata:
     "@eslint/eslintrc": 3
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261221121019
+    "@justeattakeaway/pie-webc": 1.4.2
     "@lit-labs/nextjs": 0.2.4
     "@lit/react": 1.0.8
     "@types/node": 20.19.25
@@ -10830,7 +10830,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261221121019
+    "@justeattakeaway/pie-webc": 1.4.2
     just-kebab-case: 4.2.0
     npm-check-updates: 18.3.1
     nuxt: 3.14.1592
@@ -11464,7 +11464,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "pie-aperture@workspace:."
   dependencies:
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261221121019
+    "@justeattakeaway/pie-webc": 1.4.2
     "@percy/cli": 1.32.6
     "@percy/playwright": 1.1.2
     "@playwright/test": 1.50.1
@@ -14423,7 +14423,7 @@ __metadata:
   dependencies:
     "@justeattakeaway/pie-css": 1.9.3
     "@justeattakeaway/pie-icons-webc": 1.31.1
-    "@justeattakeaway/pie-webc": 0.0.0-snapshot-release-20261221121019
+    "@justeattakeaway/pie-webc": 1.4.2
     npm-check-updates: 18.3.1
     sass: 1.98.0
     vite: 4.5.5
